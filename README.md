@@ -11,7 +11,7 @@ section-aware chunking, metadata filtering, and MMR re-ranking.
 
 ![Gradio UI showing a grounded 20 A answer with source and section citations](docs/assets/gradio-ui.png)
 
-## Why this is not a tutorial clone
+
 
 - **Metadata filtering** by source document and exact section, so a question
   can be restricted to one datasheet or one ratings table.
