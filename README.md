@@ -1,8 +1,8 @@
 # Engineering Spec & Datasheet RAG Assistant
 
 A retrieval-augmented generation (RAG) assistant for technical PDFs, manuals,
-and datasheets. It returns grounded answers with exact source citations —
-document, section, and page where available — instead of asking an LLM to
+and datasheets. It returns grounded answers with exact source citations 
+document, section, and page where available instead of asking an LLM to
 answer from memory.
 
 Built as original proof of work while completing IBM's **RAG and Agentic AI
