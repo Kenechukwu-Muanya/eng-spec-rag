@@ -9,6 +9,8 @@ Built as original proof of work while completing IBM's **RAG and Agentic AI
 Professional Certificate**, applying advanced retrieval ideas from the course:
 section-aware chunking, metadata filtering, and MMR re-ranking.
 
+![Gradio UI showing a grounded 20 A answer with source and section citations](docs/assets/gradio-ui.png)
+
 ## Why this is not a tutorial clone
 
 - **Metadata filtering** by source document and exact section, so a question
